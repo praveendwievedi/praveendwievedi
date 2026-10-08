@@ -1,8 +1,8 @@
 # Hi 👋, I'm Praveen Dwivedi
 
-### Java Backend Developer | Spring Boot | Microservices | DevOps Enthusiast
+### Software Engineer
 
-I am a graduate in Electronics and Communication Engineering from NIT Agartala, passionate about building scalable backend systems and full-stack applications.
+I am a graduate in Electronics and Communication Engineering from NIT Agartala, passionate about building scalable systems and full-stack applications.
 
 ---
 
@@ -19,10 +19,10 @@ I am a graduate in Electronics and Communication Engineering from NIT Agartala, 
 
 ## 🎯 Current Focus
 
-* Building scalable Microservices using Spring Boot
+* Building scalable Microservices systems using Spring Boot
 * Learning Kubernetes and container orchestration
-* Improving System Design skills
-* Exploring event-driven architecture with RabbitMQ
+* Upskilling in System Design 
+* Exploring event-driven architecture with MessagingQueues
 * Preparing for Backend Software Engineering roles
 
 ---
