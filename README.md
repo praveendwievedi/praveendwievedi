@@ -20,10 +20,9 @@ I am a graduate in Electronics and Communication Engineering from NIT Agartala, 
 ## 🎯 Current Focus
 
 * Building scalable Microservices systems using Spring Boot
+* Working in the Networking and Telecom domain and understanding the concepts and codes.
 * Learning Kubernetes and container orchestration
 * Upskilling in System Design 
-* Exploring event-driven architecture with MessagingQueues
-* Preparing for Backend Software Engineering roles
 
 ---
 
